@@ -19,11 +19,13 @@
 // year — into the lesson itself, in the voice of someone who lived it
 // and came out the other side. Only this person's older self could
 // write it, it lands in a breath, and it stays after a single reading.
-// Running the program prints that line, and nothing else.
+// Revised after running: "let it" instead of "let it happen" — the
+// shorter landing fits a line meant to arrive in one breath. Running
+// the program prints that line, and nothing else.
 
 /** The one line to send back to a younger self. */
 function youngerSelf(): string {
-  return "That 'wasted' year will teach you everything the degree doesn't \u2014 let it happen.";
+  return "That 'wasted' year will teach you everything the degree doesn't \u2014 let it.";
 }
 
 console.log(youngerSelf());
